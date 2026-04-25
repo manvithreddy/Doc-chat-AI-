@@ -1,0 +1,16 @@
+[project]
+name = "docchat-ai"
+version = "0.1.0"
+description = "DocChat AI"
+dependencies = [
+    "transformers",
+    "datasets",
+    "peft",
+    "accelerate",
+    "bitsandbytes",
+    "fastapi",
+    "uvicorn",
+    "streamlit",
+    "scikit-learn",
+    "rouge-score"
+]

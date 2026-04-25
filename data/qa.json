@@ -1,0 +1,95 @@
+{"doc":"Artificial Intelligence allows machines to perform tasks that normally require human intelligence.","q":"What does Artificial Intelligence allow machines to do?","a":"It allows machines to perform tasks that require human intelligence."}
+{"doc":"AI systems can learn from experience and improve over time.","q":"How do AI systems improve?","a":"They learn from experience and improve over time."}
+{"doc":"Python is widely used because of its simple syntax.","q":"Why is Python widely used?","a":"Because it has simple syntax."}
+{"doc":"Python supports libraries like NumPy and Pandas.","q":"Name two libraries supported by Python.","a":"NumPy and Pandas."}
+{"doc":"Machine learning models are trained using data.","q":"How are machine learning models trained?","a":"They are trained using data."}
+{"doc":"Supervised learning requires labeled datasets.","q":"What type of data is needed for supervised learning?","a":"Labeled datasets are required."}
+{"doc":"Unsupervised learning identifies patterns without labels.","q":"What does unsupervised learning identify?","a":"It identifies patterns without labels."}
+{"doc":"Deep learning models are based on neural networks.","q":"What are deep learning models based on?","a":"They are based on neural networks."}
+{"doc":"FastAPI enables quick API development in Python.","q":"What does FastAPI enable?","a":"It enables quick API development."}
+{"doc":"FastAPI supports automatic documentation.","q":"What feature does FastAPI provide for docs?","a":"Automatic documentation."}
+{"doc":"Streamlit allows rapid creation of data applications.","q":"What does Streamlit allow?","a":"It allows rapid creation of data applications."}
+{"doc":"Streamlit apps can be built using pure Python.","q":"How are Streamlit apps built?","a":"Using pure Python."}
+{"doc":"Transformers use attention mechanisms to process data.","q":"What mechanism do transformers use?","a":"They use attention mechanisms."}
+{"doc":"LoRA reduces the number of trainable parameters.","q":"What does LoRA reduce?","a":"It reduces trainable parameters."}
+{"doc":"LoRA is used in efficient model fine-tuning.","q":"Where is LoRA used?","a":"In efficient model fine-tuning."}
+{"doc":"Natural Language Processing helps machines interpret human language.","q":"What does NLP help machines do?","a":"Interpret human language."}
+{"doc":"Data science combines statistics and programming.","q":"What fields does data science combine?","a":"Statistics and programming."}
+{"doc":"Cloud computing allows access to resources over the internet.","q":"How are cloud resources accessed?","a":"Over the internet."}
+{"doc":"APIs define how software components interact.","q":"What do APIs define?","a":"They define interactions between software components."}
+{"doc":"Datasets are essential for training machine learning models.","q":"Why are datasets important?","a":"They are essential for training models."}
+{"doc":"Neural networks consist of interconnected layers.","q":"What do neural networks consist of?","a":"Interconnected layers."}
+{"doc":"Big data refers to extremely large datasets.","q":"What does big data refer to?","a":"Extremely large datasets."}
+{"doc":"Git helps track changes in code.","q":"What does Git help with?","a":"Tracking code changes."}
+{"doc":"Docker containers package applications and dependencies.","q":"What do Docker containers package?","a":"Applications and dependencies."}
+{"doc":"Linux is known for its stability and security.","q":"What is Linux known for?","a":"Stability and security."}
+{"doc":"Evaluation metrics measure model performance.","q":"What do evaluation metrics measure?","a":"Model performance."}
+{"doc":"F1 score balances precision and recall.","q":"What does F1 score balance?","a":"Precision and recall."}
+{"doc":"ROUGE measures similarity between texts.","q":"What does ROUGE measure?","a":"Similarity between texts."}
+{"doc":"BERTScore evaluates semantic similarity.","q":"What does BERTScore evaluate?","a":"Semantic similarity."}
+{"doc":"Inference is the process of making predictions.","q":"What is inference?","a":"The process of making predictions."}
+{"doc":"Training involves updating model weights.","q":"What happens during training?","a":"Model weights are updated."}
+{"doc":"Tokenization converts text into tokens.","q":"What does tokenization do?","a":"It converts text into tokens."}
+{"doc":"Large language models generate human-like text.","q":"What do LLMs generate?","a":"Human-like text."}
+{"doc":"Fine-tuning adapts models to specific tasks.","q":"What does fine-tuning do?","a":"It adapts models to tasks."}
+{"doc":"Overfitting occurs when a model memorizes data.","q":"What is overfitting?","a":"When a model memorizes data."}
+{"doc":"Underfitting happens when a model is too simple.","q":"What is underfitting?","a":"When a model is too simple."}
+{"doc":"Batch size controls how many samples are processed at once.","q":"What does batch size control?","a":"Number of samples processed at once."}
+{"doc":"Learning rate determines how fast a model learns.","q":"What does learning rate determine?","a":"How fast a model learns."}
+{"doc":"Epoch is one full pass through the dataset.","q":"What is an epoch?","a":"One full pass through the dataset."}
+{"doc":"GPU accelerates model training.","q":"What does GPU do in training?","a":"It accelerates training."}
+{"doc":"CPU can also be used for model training.","q":"Can CPU be used for training?","a":"Yes, CPU can be used."}
+{"doc":"Quantization reduces model size.","q":"What does quantization reduce?","a":"Model size."}
+{"doc":"Bitsandbytes enables low precision training.","q":"What does bitsandbytes enable?","a":"Low precision training."}
+{"doc":"Transformers library provides pre-trained models.","q":"What does transformers library provide?","a":"Pre-trained models."}
+{"doc":"Datasets library helps load and process datasets.","q":"What does datasets library help with?","a":"Loading and processing datasets."}
+{"doc":"FastAPI uses ASGI for high performance.","q":"What does FastAPI use?","a":"ASGI."}
+{"doc":"Uvicorn is an ASGI server.","q":"What is Uvicorn?","a":"An ASGI server."}
+{"doc":"Streamlit provides interactive UI components.","q":"What does Streamlit provide?","a":"Interactive UI components."}
+{"doc":"Requests library is used for HTTP calls.","q":"What is requests library used for?","a":"HTTP calls."}
+{"doc":"JSON is a format for data exchange.","q":"What is JSON?","a":"A data exchange format."}
+{"doc":"Edge cases test unusual scenarios.","q":"What do edge cases test?","a":"Unusual scenarios."}
+{"doc":"Error handling improves system reliability.","q":"What does error handling improve?","a":"System reliability."}
+{"doc":"Concurrency allows multiple requests at once.","q":"What does concurrency allow?","a":"Multiple requests at once."}
+{"doc":"Token limit restricts input size.","q":"What does token limit restrict?","a":"Input size."}
+{"doc":"Truncation shortens long inputs.","q":"What does truncation do?","a":"Shortens long inputs."}
+{"doc":"Chat history maintains conversation context.","q":"What does chat history maintain?","a":"Conversation context."}
+{"doc":"Confidence score indicates prediction certainty.","q":"What does confidence score indicate?","a":"Prediction certainty."}
+{"doc":"Threshold filters low confidence outputs.","q":"What does threshold do?","a":"Filters low confidence outputs."}
+{"doc":"API key secures endpoints.","q":"What does API key do?","a":"Secures endpoints."}
+{"doc":"Deployment makes apps accessible online.","q":"What does deployment do?","a":"Makes apps accessible online."}
+{"doc":"Hugging Face hosts ML models.","q":"What does Hugging Face host?","a":"Machine learning models."}
+{"doc":"Spaces allow app deployment.","q":"What do Spaces allow?","a":"App deployment."}
+{"doc":"LoRA adapters store fine-tuned weights.","q":"What do LoRA adapters store?","a":"Fine-tuned weights."}
+{"doc":"Checkpoint saves training progress.","q":"What does checkpoint save?","a":"Training progress."}
+{"doc":"Model loading initializes weights.","q":"What happens during model loading?","a":"Weights are initialized."}
+{"doc":"Electric vehicles run on electricity instead of fuel.","q":"What powers electric vehicles?","a":"Electric vehicles are powered by electricity."}
+{"doc":"Solar energy is obtained from sunlight.","q":"Where does solar energy come from?","a":"Solar energy comes from sunlight."}
+{"doc":"Blockchain is a distributed ledger technology.","q":"What is blockchain?","a":"Blockchain is a distributed ledger technology."}
+{"doc":"Cybersecurity protects systems from digital attacks.","q":"What does cybersecurity protect against?","a":"It protects against digital attacks."}
+{"doc":"The internet connects computers worldwide.","q":"What does the internet do?","a":"It connects computers worldwide."}
+{"doc":"HTTP is a protocol used for web communication.","q":"What is HTTP used for?","a":"It is used for web communication."}
+{"doc":"HTTPS adds security to HTTP using encryption.","q":"What does HTTPS add to HTTP?","a":"It adds security using encryption."}
+{"doc":"Databases store structured information.","q":"What do databases store?","a":"They store structured information."}
+{"doc":"SQL is used to query databases.","q":"What is SQL used for?","a":"It is used to query databases."}
+{"doc":"NoSQL databases handle unstructured data.","q":"What type of data do NoSQL databases handle?","a":"They handle unstructured data."}
+{"doc":"Operating systems manage hardware resources.","q":"What do operating systems manage?","a":"They manage hardware resources."}
+{"doc":"Windows is a popular operating system.","q":"Name a popular operating system.","a":"Windows is a popular operating system."}
+{"doc":"MacOS is developed by Apple.","q":"Who develops MacOS?","a":"MacOS is developed by Apple."}
+{"doc":"Android is used in mobile devices.","q":"Where is Android used?","a":"It is used in mobile devices."}
+{"doc":"iOS powers Apple smartphones.","q":"What powers Apple smartphones?","a":"iOS powers Apple smartphones."}
+{"doc":"WiFi allows wireless internet access.","q":"What does WiFi provide?","a":"It provides wireless internet access."}
+{"doc":"Bluetooth connects devices over short distances.","q":"What does Bluetooth do?","a":"It connects devices over short distances."}
+{"doc":"RAM stores temporary data for quick access.","q":"What does RAM store?","a":"It stores temporary data."}
+{"doc":"ROM stores permanent data.","q":"What type of data does ROM store?","a":"It stores permanent data."}
+{"doc":"CPU executes instructions in a computer.","q":"What does a CPU do?","a":"It executes instructions."}
+{"doc":"Graphics cards handle visual output.","q":"What do graphics cards handle?","a":"They handle visual output."}
+{"doc":"Monitors display output from computers.","q":"What do monitors do?","a":"They display output."}
+{"doc":"Keyboards are used for input.","q":"What are keyboards used for?","a":"They are used for input."}
+{"doc":"Mouse devices control cursor movement.","q":"What does a mouse control?","a":"It controls cursor movement."}
+{"doc":"Printers produce physical copies of documents.","q":"What do printers produce?","a":"They produce physical copies."}
+{"doc":"Cloud storage allows saving data online.","q":"What does cloud storage allow?","a":"It allows saving data online."}
+{"doc":"Emails are used for communication.","q":"What are emails used for?","a":"They are used for communication."}
+{"doc":"Web browsers access internet websites.","q":"What do web browsers do?","a":"They access websites."}
+{"doc":"Search engines help find information online.","q":"What do search engines do?","a":"They help find information online."}
+{"doc":"Firewalls protect networks from unauthorized access.","q":"What do firewalls protect against?","a":"They protect against unauthorized access."}
