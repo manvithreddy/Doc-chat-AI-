@@ -151,7 +151,14 @@ Output:
 
 ## 📸 Screenshots
 
-*Add your screenshots here (UI + Swagger)*
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1d943ac3-d1c7-4bbb-b029-1e2242d738d4" />
+
+<img width="1920" height="1080" alt="ui  ask" src="https://github.com/user-attachments/assets/0182e091-e654-40b8-a5b7-2488ff32cc5c" />
+
+<img width="1920" height="1080" alt="toxicity " src="https://github.com/user-attachments/assets/d68fc01a-08c5-40b9-9e44-102aaf3a04ba" />
+
+<img width="1920" height="1080" alt="code" src="https://github.com/user-attachments/assets/e38e4a25-da56-49cf-bd13-52674646d428" />
+
 
 ---
 
